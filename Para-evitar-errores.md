@@ -7,7 +7,7 @@ $ pip install fastapi
 $ pip install sqlalchemy
 
 # install pymsql 
-$ pip install pymsql
+$ pip install pymysql
 
 # alembic para migraciones 
 $ pip install alembic
